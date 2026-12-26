@@ -1,14 +1,10 @@
 {
-  "last_updated": "2026-12-25 04:26:13",
+  "last_updated": "2026-12-26 04:24:13",
   "data": [
     {
       "name": "美金 / 台幣 (USD/TWD)",
-      "current_rate": 32.983,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 32.216
-        },
         {
           "date": "2016-12-28",
           "value": 32.272
@@ -10403,18 +10399,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 32.983
+          "value": NaN
         }
       ]
     },
     {
       "name": "美金 / 斯里蘭卡盧比 (USD/LKR)",
-      "current_rate": 333.35,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 146.33
-        },
         {
           "date": "2016-12-28",
           "value": 146.08
@@ -20809,18 +20801,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 333.35
+          "value": NaN
         }
       ]
     },
     {
       "name": "美金 / 人民幣 (USD/CNY)",
-      "current_rate": 6.6825,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 6.9447
-        },
         {
           "date": "2016-12-28",
           "value": 6.9425
@@ -31215,18 +31203,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 6.6825
+          "value": NaN
         }
       ]
     },
     {
       "name": "台幣 / 人民幣 (TWD/CNY)",
-      "current_rate": 0.2026,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 0.2156
-        },
         {
           "date": "2016-12-28",
           "value": 0.2151
@@ -41621,18 +41605,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 0.2026
+          "value": NaN
         }
       ]
     },
     {
       "name": "人民幣 / 美金 (CNY/USD)",
-      "current_rate": 0.1496,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 0.144
-        },
         {
           "date": "2016-12-28",
           "value": 0.144
@@ -52027,18 +52007,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 0.1496
+          "value": NaN
         }
       ]
     },
     {
       "name": "人民幣 / 台幣 (CNY/TWD)",
-      "current_rate": 4.9357,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 4.6389
-        },
         {
           "date": "2016-12-28",
           "value": 4.6485
@@ -62433,18 +62409,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 4.9357
+          "value": NaN
         }
       ]
     },
     {
       "name": "美金 / 日幣 (USD/JPY)",
-      "current_rate": 161.854,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 117.192
-        },
         {
           "date": "2016-12-28",
           "value": 117.48
@@ -72839,18 +72811,14 @@
         },
         {
           "date": "2026-12-25",
-          "value": 161.854
+          "value": NaN
         }
       ]
     },
     {
       "name": "台幣 / 日幣 (TWD/JPY)",
-      "current_rate": 4.9072,
+      "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-27",
-          "value": 3.6377
-        },
         {
           "date": "2016-12-28",
           "value": 3.6403
@@ -83245,7 +83213,7 @@
         },
         {
           "date": "2026-12-25",
-          "value": 4.9072
+          "value": NaN
         }
       ]
     }
