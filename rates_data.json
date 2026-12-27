@@ -1,14 +1,10 @@
 {
-  "last_updated": "2026-12-26 04:24:13",
+  "last_updated": "2026-12-27 04:02:38",
   "data": [
     {
       "name": "美金 / 台幣 (USD/TWD)",
       "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-28",
-          "value": 32.272
-        },
         {
           "date": "2016-12-29",
           "value": 32.296
@@ -10408,10 +10404,6 @@
       "current_rate": NaN,
       "history": [
         {
-          "date": "2016-12-28",
-          "value": 146.08
-        },
-        {
           "date": "2016-12-29",
           "value": 146.33
         },
@@ -20809,10 +20801,6 @@
       "name": "美金 / 人民幣 (USD/CNY)",
       "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-28",
-          "value": 6.9425
-        },
         {
           "date": "2016-12-29",
           "value": 6.9581
@@ -31212,10 +31200,6 @@
       "current_rate": NaN,
       "history": [
         {
-          "date": "2016-12-28",
-          "value": 0.2151
-        },
-        {
           "date": "2016-12-29",
           "value": 0.2154
         },
@@ -41613,10 +41597,6 @@
       "name": "人民幣 / 美金 (CNY/USD)",
       "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-28",
-          "value": 0.144
-        },
         {
           "date": "2016-12-29",
           "value": 0.1437
@@ -52016,10 +51996,6 @@
       "current_rate": NaN,
       "history": [
         {
-          "date": "2016-12-28",
-          "value": 4.6485
-        },
-        {
           "date": "2016-12-29",
           "value": 4.6415
         },
@@ -62418,10 +62394,6 @@
       "current_rate": NaN,
       "history": [
         {
-          "date": "2016-12-28",
-          "value": 117.48
-        },
-        {
           "date": "2016-12-29",
           "value": 117.087
         },
@@ -72819,10 +72791,6 @@
       "name": "台幣 / 日幣 (TWD/JPY)",
       "current_rate": NaN,
       "history": [
-        {
-          "date": "2016-12-28",
-          "value": 3.6403
-        },
         {
           "date": "2016-12-29",
           "value": 3.6254
